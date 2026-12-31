@@ -2,7 +2,27 @@
 
 ## Static Landing Page Built for Practice
 
-Welcome to AppLab, a static landing page created to showcase web development skills. This project serves as a practical exercise to explore and implement various design and coding techniques.
+Welcome to AppLab, a static landing page created for educational purposes. This project serves as a practical exercise to explore and implement various design and coding techniques.
+
+## Building
+
+Install the dependencies using Yarn:
+
+```bash
+yarn
+```
+
+Or using NPM:
+
+```bash
+npm install
+```
+
+Build the output files in `dist/`:
+
+```bash
+npx gulp build
+```
 
 ## Credits
 
